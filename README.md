@@ -4,7 +4,7 @@
 
 <h3>پنل وب حرفه‌ای برای مدیریت تونل‌های چند‌هسته‌ای روی چند سرور · Professional Web Panel for Multi-Core Tunnels on Multiple Servers</h3>
 
-[![Release](https://img.shields.io/badge/release-v0.10.46-2ea44f?style=flat-square)](https://github.com/behzadea12/Paqet-Panel/releases/tag/v0.10.46)
+[![Release](https://img.shields.io/badge/release-v0.10.47-2ea44f?style=flat-square)](https://github.com/behzadea12/Paqet-Panel/releases/tag/v0.10.47)
 [![Platforms](https://img.shields.io/badge/linux-amd64%20%7C%20arm64%20%7C%20armv7%20%7C%20386%20%7C%20riscv64-0969da?style=flat-square)](#fa-requirements)
 [![Cores](https://img.shields.io/badge/tunnel%20cores-9-8250df?style=flat-square)](#fa-features)
 [![Languages](https://img.shields.io/badge/UI%20languages-8%20(RTL%20ready)-bf3989?style=flat-square)](#fa-features)
@@ -151,11 +151,11 @@ curl -fsSL https://github.com/behzadea12/Paqet-Panel/releases/latest/download/in
 - **سیستم‌عامل:** لینوکس با `systemd` (Debian، Ubuntu، Rocky/Alma، Arch و ...)
 - **معماری‌های پشتیبانی‌شده:** `linux/amd64`، `linux/arm64`، `linux/armv7`، `linux/386`، `linux/riscv64`
 - **ابزارهای پایه:** `curl`، `tar`، `xz`، `sha256sum`، `install` (از coreutils) و `cmp`. نصاب می‌تونه ابزارهای نصب‌نشده رو خودش نصب کنه. `openssl` (نسخهٔ 3.x) اختیاریه و فقط وقتی لازمه که با `--pubkey` امضای ریلیز رو بررسی کنی.
-- **محتویات هر آرشیو (`paqet-release-v0.10.46-linux-<arch>.tar.xz`):** `paqet-panel-linux-<arch>`، `paqet-node-linux-<arch>`، `paqet-caddy-linux-<arch>` (نسخهٔ Caddy `v2.11.7`)، `install.sh`، `uninstall.sh`، `update-guard.sh` و فایل `SHA256SUMS` داخلی.
+- **محتویات هر آرشیو (`paqet-release-v0.10.47-linux-<arch>.tar.xz`):** `paqet-panel-linux-<arch>`، `paqet-node-linux-<arch>`، `paqet-caddy-linux-<arch>` (نسخهٔ Caddy `v2.11.7`)، `install.sh`، `uninstall.sh`، `update-guard.sh` و فایل `SHA256SUMS` داخلی.
 
 <a id="fa-recent"></a>
 
-### 🆕 تازه‌های v0.10.43 تا v0.10.46
+### 🆕 تازه‌های v0.10.43 تا v0.10.47
 
 - **بررسی چک‌سام دلخواه:** اگه با `--sha256` یه چک‌سام مشخص بدی، نصاب حتماً فایل رو با همون مقایسه می‌کنه، حتی اگه `SHA256SUMS` هم کنار فایل باشه.
 - **نصب آفلاین ساده‌تر:** `--from DIR` حالا آرشیو `.tar.xz` ریلیز رو که داخل اون پوشه گذاشتی خودش پیدا می‌کنه، بررسی می‌کنه و نصب می‌کنه.
@@ -308,11 +308,11 @@ curl -fsSL https://github.com/behzadea12/Paqet-Panel/releases/latest/download/in
 - **OS:** Linux with `systemd` (Debian, Ubuntu, Rocky/Alma, Arch, etc.)
 - **Architectures:** `linux/amd64`, `linux/arm64`, `linux/armv7`, `linux/386`, `linux/riscv64`
 - **Tools:** `curl`, `tar`, `xz`, `sha256sum`, `install` (from coreutils), and `cmp`. The installer can install missing tools for you. `openssl` (3.x) is optional and only required when verifying release signatures with `--pubkey`.
-- **Each release archive (`paqet-release-v0.10.46-linux-<arch>.tar.xz`) contains:** `paqet-panel-linux-<arch>`, `paqet-node-linux-<arch>`, `paqet-caddy-linux-<arch>` (Caddy `v2.11.7`), `install.sh`, `uninstall.sh`, `update-guard.sh`, and an inner `SHA256SUMS`.
+- **Each release archive (`paqet-release-v0.10.47-linux-<arch>.tar.xz`) contains:** `paqet-panel-linux-<arch>`, `paqet-node-linux-<arch>`, `paqet-caddy-linux-<arch>` (Caddy `v2.11.7`), `install.sh`, `uninstall.sh`, `update-guard.sh`, and an inner `SHA256SUMS`.
 
 <a id="en-recent"></a>
 
-### 🆕 Recent changes (v0.10.43 – v0.10.46)
+### 🆕 Recent changes (v0.10.43 – v0.10.47)
 
 - **Explicit checksum pinning:** if you pass a checksum with `--sha256`, the installer always verifies the file against it, even when a `SHA256SUMS` file sits next to the download.
 - **Easier offline installs:** `--from DIR` now finds, verifies, and installs a release `.tar.xz` archive stored in that directory.
